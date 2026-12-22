@@ -1,0 +1,43 @@
+commodity,unit,currency,as_of,spot,month,price
+Brent crude,barrel,USD,2026-12-22,82.4,2027-01,82.1
+Brent crude,barrel,USD,2026-12-22,82.4,2027-02,81.55
+Brent crude,barrel,USD,2026-12-22,82.4,2027-03,81.05
+Brent crude,barrel,USD,2026-12-22,82.4,2027-04,80.6
+Brent crude,barrel,USD,2026-12-22,82.4,2027-06,79.8
+Brent crude,barrel,USD,2026-12-22,82.4,2027-09,78.9
+Brent crude,barrel,USD,2026-12-22,82.4,2027-12,77.8
+Brent crude,barrel,USD,2026-12-22,82.4,2028-06,76.2
+Brent crude,barrel,USD,2026-12-22,82.4,2028-12,74.9
+Gold,troy ounce,USD,2026-12-22,2650.0,2027-02,2662.0
+Gold,troy ounce,USD,2026-12-22,2650.0,2027-04,2678.0
+Gold,troy ounce,USD,2026-12-22,2650.0,2027-06,2695.0
+Gold,troy ounce,USD,2026-12-22,2650.0,2027-08,2712.0
+Gold,troy ounce,USD,2026-12-22,2650.0,2027-12,2745.0
+Gold,troy ounce,USD,2026-12-22,2650.0,2028-06,2795.0
+Gold,troy ounce,USD,2026-12-22,2650.0,2028-12,2845.0
+Aluminium,tonne,USD,2026-12-22,2480.0,2027-01,2495.0
+Aluminium,tonne,USD,2026-12-22,2480.0,2027-03,2520.0
+Aluminium,tonne,USD,2026-12-22,2480.0,2027-06,2555.0
+Aluminium,tonne,USD,2026-12-22,2480.0,2027-09,2590.0
+Aluminium,tonne,USD,2026-12-22,2480.0,2027-12,2625.0
+Aluminium,tonne,USD,2026-12-22,2480.0,2028-06,2690.0
+Copper,tonne,USD,2026-12-22,9200.0,2027-01,9250.0
+Copper,tonne,USD,2026-12-22,9200.0,2027-03,9380.0
+Copper,tonne,USD,2026-12-22,9200.0,2027-06,9450.0
+Copper,tonne,USD,2026-12-22,9200.0,2027-09,9400.0
+Copper,tonne,USD,2026-12-22,9200.0,2027-12,9320.0
+Copper,tonne,USD,2026-12-22,9200.0,2028-06,9180.0
+Natural gas,MMBtu,USD,2026-12-22,3.1,2027-01,3.35
+Natural gas,MMBtu,USD,2026-12-22,3.1,2027-02,3.28
+Natural gas,MMBtu,USD,2026-12-22,3.1,2027-03,2.95
+Natural gas,MMBtu,USD,2026-12-22,3.1,2027-04,2.8
+Natural gas,MMBtu,USD,2026-12-22,3.1,2027-06,2.95
+Natural gas,MMBtu,USD,2026-12-22,3.1,2027-09,3.05
+Natural gas,MMBtu,USD,2026-12-22,3.1,2027-12,3.45
+Natural gas,MMBtu,USD,2026-12-22,3.1,2028-01,3.6
+Wheat,bushel,US cents,2026-12-22,610.0,2027-03,625.0
+Wheat,bushel,US cents,2026-12-22,610.0,2027-05,632.0
+Wheat,bushel,US cents,2026-12-22,610.0,2027-07,618.0
+Wheat,bushel,US cents,2026-12-22,610.0,2027-09,605.0
+Wheat,bushel,US cents,2026-12-22,610.0,2027-12,622.0
+Wheat,bushel,US cents,2026-12-22,610.0,2028-03,635.0

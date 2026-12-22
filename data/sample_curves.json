@@ -1,0 +1,222 @@
+{
+  "as_of": "2026-12-22",
+  "curves": [
+    {
+      "contracts": [
+        {
+          "month": "2027-01",
+          "price": 82.1
+        },
+        {
+          "month": "2027-02",
+          "price": 81.55
+        },
+        {
+          "month": "2027-03",
+          "price": 81.05
+        },
+        {
+          "month": "2027-04",
+          "price": 80.6
+        },
+        {
+          "month": "2027-06",
+          "price": 79.8
+        },
+        {
+          "month": "2027-09",
+          "price": 78.9
+        },
+        {
+          "month": "2027-12",
+          "price": 77.8
+        },
+        {
+          "month": "2028-06",
+          "price": 76.2
+        },
+        {
+          "month": "2028-12",
+          "price": 74.9
+        }
+      ],
+      "currency": "USD",
+      "name": "Brent crude",
+      "spot": 82.4,
+      "unit": "barrel"
+    },
+    {
+      "contracts": [
+        {
+          "month": "2027-02",
+          "price": 2662.0
+        },
+        {
+          "month": "2027-04",
+          "price": 2678.0
+        },
+        {
+          "month": "2027-06",
+          "price": 2695.0
+        },
+        {
+          "month": "2027-08",
+          "price": 2712.0
+        },
+        {
+          "month": "2027-12",
+          "price": 2745.0
+        },
+        {
+          "month": "2028-06",
+          "price": 2795.0
+        },
+        {
+          "month": "2028-12",
+          "price": 2845.0
+        }
+      ],
+      "currency": "USD",
+      "name": "Gold",
+      "spot": 2650.0,
+      "unit": "troy ounce"
+    },
+    {
+      "contracts": [
+        {
+          "month": "2027-01",
+          "price": 2495.0
+        },
+        {
+          "month": "2027-03",
+          "price": 2520.0
+        },
+        {
+          "month": "2027-06",
+          "price": 2555.0
+        },
+        {
+          "month": "2027-09",
+          "price": 2590.0
+        },
+        {
+          "month": "2027-12",
+          "price": 2625.0
+        },
+        {
+          "month": "2028-06",
+          "price": 2690.0
+        }
+      ],
+      "currency": "USD",
+      "name": "Aluminium",
+      "spot": 2480.0,
+      "unit": "tonne"
+    },
+    {
+      "contracts": [
+        {
+          "month": "2027-01",
+          "price": 9250.0
+        },
+        {
+          "month": "2027-03",
+          "price": 9380.0
+        },
+        {
+          "month": "2027-06",
+          "price": 9450.0
+        },
+        {
+          "month": "2027-09",
+          "price": 9400.0
+        },
+        {
+          "month": "2027-12",
+          "price": 9320.0
+        },
+        {
+          "month": "2028-06",
+          "price": 9180.0
+        }
+      ],
+      "currency": "USD",
+      "name": "Copper",
+      "spot": 9200.0,
+      "unit": "tonne"
+    },
+    {
+      "contracts": [
+        {
+          "month": "2027-01",
+          "price": 3.35
+        },
+        {
+          "month": "2027-02",
+          "price": 3.28
+        },
+        {
+          "month": "2027-03",
+          "price": 2.95
+        },
+        {
+          "month": "2027-04",
+          "price": 2.8
+        },
+        {
+          "month": "2027-06",
+          "price": 2.95
+        },
+        {
+          "month": "2027-09",
+          "price": 3.05
+        },
+        {
+          "month": "2027-12",
+          "price": 3.45
+        },
+        {
+          "month": "2028-01",
+          "price": 3.6
+        }
+      ],
+      "currency": "USD",
+      "name": "Natural gas",
+      "spot": 3.1,
+      "unit": "MMBtu"
+    },
+    {
+      "contracts": [
+        {
+          "month": "2027-03",
+          "price": 625.0
+        },
+        {
+          "month": "2027-05",
+          "price": 632.0
+        },
+        {
+          "month": "2027-07",
+          "price": 618.0
+        },
+        {
+          "month": "2027-09",
+          "price": 605.0
+        },
+        {
+          "month": "2027-12",
+          "price": 622.0
+        },
+        {
+          "month": "2028-03",
+          "price": 635.0
+        }
+      ],
+      "currency": "US cents",
+      "name": "Wheat",
+      "spot": 610.0,
+      "unit": "bushel"
+    }
+  ],
+  "note": "Made up sample prices for learning. Not live market prices."
+}
