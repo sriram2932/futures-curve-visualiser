@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img">
+<title>Futures curves, front contract = 100</title>
+<rect width="900" height="520" fill="#ffffff"/>
+<text x="70" y="30" font-family="sans-serif" font-size="18" font-weight="bold" fill="#111827">Futures curves, front contract = 100</text>
+<line x1="70" y1="460.0" x2="730" y2="460.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="464.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#374151">81.6</text>
+<line x1="70" y1="357.5" x2="730" y2="357.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="361.5" text-anchor="end" font-family="sans-serif" font-size="12" fill="#374151">88.7</text>
+<line x1="70" y1="255.0" x2="730" y2="255.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="259.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#374151">95.7</text>
+<line x1="70" y1="152.5" x2="730" y2="152.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="156.5" text-anchor="end" font-family="sans-serif" font-size="12" fill="#374151">102.7</text>
+<line x1="70" y1="50.0" x2="730" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="62" y="54.0" text-anchor="end" font-family="sans-serif" font-size="12" fill="#374151">109.8</text>
+<line x1="70.0" y1="50" x2="70.0" y2="460" stroke="#f3f4f6" stroke-width="1"/>
+<text x="70.0" y="480" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">0</text>
+<line x1="242.2" y1="50" x2="242.2" y2="460" stroke="#f3f4f6" stroke-width="1"/>
+<text x="242.2" y="480" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">6</text>
+<line x1="414.3" y1="50" x2="414.3" y2="460" stroke="#f3f4f6" stroke-width="1"/>
+<text x="414.3" y="480" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">12</text>
+<line x1="586.5" y1="50" x2="586.5" y2="460" stroke="#f3f4f6" stroke-width="1"/>
+<text x="586.5" y="480" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#374151">18</text>
+<line x1="70" y1="460" x2="730" y2="460" stroke="#9ca3af"/>
+<line x1="70" y1="50" x2="70" y2="460" stroke="#9ca3af"/>
+<text x="400" y="508" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Months from front contract</text>
+<text x="18" y="255" text-anchor="middle" transform="rotate(-90 18 255)" font-family="sans-serif" font-size="13" fill="#111827">Price, front contract = 100</text>
+<line x1="70" y1="192.3" x2="730" y2="192.3" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+<polyline points="70.0,192.3 98.7,202.0 127.4,210.9 156.1,218.9 213.5,233.1 299.6,249.1 385.7,268.7 557.8,297.1 730.0,320.2" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+<circle cx="70.0" cy="192.3" r="3.5" fill="#0f766e"/>
+<circle cx="98.7" cy="202.0" r="3.5" fill="#0f766e"/>
+<circle cx="127.4" cy="210.9" r="3.5" fill="#0f766e"/>
+<circle cx="156.1" cy="218.9" r="3.5" fill="#0f766e"/>
+<circle cx="213.5" cy="233.1" r="3.5" fill="#0f766e"/>
+<circle cx="299.6" cy="249.1" r="3.5" fill="#0f766e"/>
+<circle cx="385.7" cy="268.7" r="3.5" fill="#0f766e"/>
+<circle cx="557.8" cy="297.1" r="3.5" fill="#0f766e"/>
+<circle cx="730.0" cy="320.2" r="3.5" fill="#0f766e"/>
+<line x1="746" y1="60" x2="770" y2="60" stroke="#0f766e" stroke-width="2.5"/>
+<text x="776" y="64" font-family="sans-serif" font-size="13" fill="#111827">Brent crude</text>
+<polyline points="70.0,192.3 127.4,183.5 184.8,174.2 242.2,164.9 357.0,146.8 529.1,119.4 701.3,92.0" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<circle cx="70.0" cy="192.3" r="3.5" fill="#b45309"/>
+<circle cx="127.4" cy="183.5" r="3.5" fill="#b45309"/>
+<circle cx="184.8" cy="174.2" r="3.5" fill="#b45309"/>
+<circle cx="242.2" cy="164.9" r="3.5" fill="#b45309"/>
+<circle cx="357.0" cy="146.8" r="3.5" fill="#b45309"/>
+<circle cx="529.1" cy="119.4" r="3.5" fill="#b45309"/>
+<circle cx="701.3" cy="92.0" r="3.5" fill="#b45309"/>
+<line x1="746" y1="84" x2="770" y2="84" stroke="#b45309" stroke-width="2.5"/>
+<text x="776" y="88" font-family="sans-serif" font-size="13" fill="#111827">Gold</text>
+<polyline points="70.0,192.3 127.4,177.7 213.5,157.2 299.6,136.7 385.7,116.3 557.8,78.3" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+<circle cx="70.0" cy="192.3" r="3.5" fill="#1d4ed8"/>
+<circle cx="127.4" cy="177.7" r="3.5" fill="#1d4ed8"/>
+<circle cx="213.5" cy="157.2" r="3.5" fill="#1d4ed8"/>
+<circle cx="299.6" cy="136.7" r="3.5" fill="#1d4ed8"/>
+<circle cx="385.7" cy="116.3" r="3.5" fill="#1d4ed8"/>
+<circle cx="557.8" cy="78.3" r="3.5" fill="#1d4ed8"/>
+<line x1="746" y1="108" x2="770" y2="108" stroke="#1d4ed8" stroke-width="2.5"/>
+<text x="776" y="112" font-family="sans-serif" font-size="13" fill="#111827">Aluminium</text>
+<polyline points="70.0,192.3 127.4,171.8 213.5,160.7 299.6,168.6 385.7,181.2 557.8,203.3" fill="none" stroke="#be123c" stroke-width="2.5"/>
+<circle cx="70.0" cy="192.3" r="3.5" fill="#be123c"/>
+<circle cx="127.4" cy="171.8" r="3.5" fill="#be123c"/>
+<circle cx="213.5" cy="160.7" r="3.5" fill="#be123c"/>
+<circle cx="299.6" cy="168.6" r="3.5" fill="#be123c"/>
+<circle cx="385.7" cy="181.2" r="3.5" fill="#be123c"/>
+<circle cx="557.8" cy="203.3" r="3.5" fill="#be123c"/>
+<line x1="746" y1="132" x2="770" y2="132" stroke="#be123c" stroke-width="2.5"/>
+<text x="776" y="136" font-family="sans-serif" font-size="13" fill="#111827">Copper</text>
+<polyline points="70.0,192.3 98.7,222.7 127.4,366.4 156.1,431.7 213.5,366.4 299.6,322.9 385.7,148.7 414.3,83.4" fill="none" stroke="#6d28d9" stroke-width="2.5"/>
+<circle cx="70.0" cy="192.3" r="3.5" fill="#6d28d9"/>
+<circle cx="98.7" cy="222.7" r="3.5" fill="#6d28d9"/>
+<circle cx="127.4" cy="366.4" r="3.5" fill="#6d28d9"/>
+<circle cx="156.1" cy="431.7" r="3.5" fill="#6d28d9"/>
+<circle cx="213.5" cy="366.4" r="3.5" fill="#6d28d9"/>
+<circle cx="299.6" cy="322.9" r="3.5" fill="#6d28d9"/>
+<circle cx="385.7" cy="148.7" r="3.5" fill="#6d28d9"/>
+<circle cx="414.3" cy="83.4" r="3.5" fill="#6d28d9"/>
+<line x1="746" y1="156" x2="770" y2="156" stroke="#6d28d9" stroke-width="2.5"/>
+<text x="776" y="160" font-family="sans-serif" font-size="13" fill="#111827">Natural gas</text>
+<polyline points="70.0,192.3 127.4,175.9 184.8,208.6 242.2,238.9 328.3,199.3 414.3,168.9" fill="none" stroke="#15803d" stroke-width="2.5"/>
+<circle cx="70.0" cy="192.3" r="3.5" fill="#15803d"/>
+<circle cx="127.4" cy="175.9" r="3.5" fill="#15803d"/>
+<circle cx="184.8" cy="208.6" r="3.5" fill="#15803d"/>
+<circle cx="242.2" cy="238.9" r="3.5" fill="#15803d"/>
+<circle cx="328.3" cy="199.3" r="3.5" fill="#15803d"/>
+<circle cx="414.3" cy="168.9" r="3.5" fill="#15803d"/>
+<line x1="746" y1="180" x2="770" y2="180" stroke="#15803d" stroke-width="2.5"/>
+<text x="776" y="184" font-family="sans-serif" font-size="13" fill="#111827">Wheat</text>
+</svg>
+
